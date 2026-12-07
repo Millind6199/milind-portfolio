@@ -1,0 +1,59 @@
+:root {
+    --bs-body-font-family: "DM Sans", system-ui, -apple-system, sans-serif;
+    --bs-font-monospace: "IBM Plex Mono", monospace;
+    --bs-primary: #2563eb;
+    --bs-primary-rgb: 37, 99, 235;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+}
+
+body {
+    background-color: white;
+    font-family: "Bricolage Grotesque", sans-serif;
+    letter-spacing: -0.025em;
+}
+
+
+h1,
+h2,
+h3,
+h4,
+.navbar-brand {
+    font-family: "Bricolage Grotesque", system-ui, sans-serif;
+    letter-spacing: -0.02em;
+}
+
+.nav-logo {
+    font-family: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+}
+
+.navbar .nav-link.text-slate {
+    color: #45556c !important;
+}
+
+.navbar .nav-link {
+    position: relative;
+    width: fit-content;
+}
+
+.navbar .nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0.5rem;
+    right: 0.5rem;
+    bottom: 4px;
+    height: 3px;
+    background-color: #2563eb;
+    border-radius: 999px;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 180ms ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link:focus-visible::after {
+    transform: scaleX(1);
+}
